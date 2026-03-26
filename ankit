@@ -1,0 +1,244 @@
+<!doctype html>
+
+<html lang="en">
+   
+   
+    <head>
+
+
+        <!-- META -->
+        <meta charset="utf-8">
+        <meta name="robots" content="noodp">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+        <!-- PAGE TITLE -->
+        <title>Jaine - Personal Portfolio</title>
+
+        <!-- FAVICON -->
+        <link rel="shortcut icon" href="assets/img/favicon.png">
+
+        <!-- FONTS -->
+        <link href="https://fonts.googleapis.com/css?family=Bellefair&amp;subset=latin-ext" rel="stylesheet">
+
+        <!-- STYLESHEETS -->
+        <link rel="stylesheet" type="text/css" href="assets/css/plugins.css">
+        <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+
+
+    </head>
+
+
+    <body>
+    
+       
+        <!-- PRELOADER -->
+        <div class="preloader">
+           
+            <div class="bounce"></div>
+            
+        </div>
+        <!-- /PRELOADER -->
+        
+        
+        <!-- NAVIGATION BUTTON -->
+        <div class="navigation-button">
+
+             <a href="https://www.shauryumm.com/"><p><i class="fa fa-info" aria-hidden="true"></i></p></a>
+
+        </div>
+        <!-- /NAVIGATION BUTTON -->
+
+
+        <!-- HERO -->
+        <div class="hero">
+
+
+            <!-- FRONT CONTENT -->
+            <div class="front-content">
+                   
+                
+                <h1>FOUNDATIONS <span>AN INITIATIVE BY AJAY DEVGN</span><br>FOOD DRIVE</h1>
+
+            </div>
+            <!-- /FRONT CONTENT -->
+
+
+        </div>
+        <!-- /HERO -->
+        
+        
+        <!-- PORTFOLIO -->
+        <div class="portfolio">
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.48_AM_1_kn1kyp.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.48_AM_1_kn1kyp.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.47_AM_g7vlyn.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.47_AM_g7vlyn.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.49_AM_di0jud.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.49_AM_di0jud.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.49_AM_1_u266tw.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1766840826/WhatsApp_Image_2025-12-25_at_11.45.49_AM_1_u266tw.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009253/WhatsApp_Image_2025-12-25_at_11.42.23_AM_w4y3md.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009253/WhatsApp_Image_2025-12-25_at_11.42.23_AM_w4y3md.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009247/WhatsApp_Image_2025-12-25_at_11.48.40_AM_1_yjn8op.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009247/WhatsApp_Image_2025-12-25_at_11.48.40_AM_1_yjn8op.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009452/WhatsApp_Image_2025-12-25_at_11.45.07_AM_dya5am.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009452/WhatsApp_Image_2025-12-25_at_11.45.07_AM_dya5am.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009253/WhatsApp_Image_2025-12-25_at_11.42.22_AM_ra7t62.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009253/WhatsApp_Image_2025-12-25_at_11.42.22_AM_ra7t62.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009447/WhatsApp_Image_2025-12-25_at_11.44.06_AM_qzhdhk.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009447/WhatsApp_Image_2025-12-25_at_11.44.06_AM_qzhdhk.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009442/WhatsApp_Image_2025-12-25_at_11.42.52_AM_2_zpw1h0.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009442/WhatsApp_Image_2025-12-25_at_11.42.52_AM_2_zpw1h0.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009248/WhatsApp_Image_2025-12-25_at_11.40.44_AM_dmlzai.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009248/WhatsApp_Image_2025-12-25_at_11.40.44_AM_dmlzai.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009443/WhatsApp_Image_2025-12-25_at_11.42.53_AM_2_zgb8dg.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009443/WhatsApp_Image_2025-12-25_at_11.42.53_AM_2_zgb8dg.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://res.cloudinary.com/ddntg8geo/image/upload/v1767009275/WhatsApp_Image_2025-12-25_at_11.42.51_AM_3_v8fxn9.jpg">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://res.cloudinary.com/ddntg8geo/image/upload/v1767009275/WhatsApp_Image_2025-12-25_at_11.42.51_AM_3_v8fxn9.jpg)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+            <!-- ITEM -->
+            <a class="item" href="https://drive.google.com/uc?export=view&id=1joofKsuyarzUk4f-ecJQq3x0SdZ2DOTc">
+               
+                <i class="fa fa-eye" aria-hidden="true"></i>
+                <div class="item-cover" style="background-image: url(https://drive.google.com/uc?export=view&id=1joofKsuyarzUk4f-ecJQq3x0SdZ2DOTc)"></div>
+                
+            </a>
+            <!-- /ITEM -->
+            
+            
+        </div>
+        <!-- /PORTFOLIO -->
+        
+        
+        <!-- FOOTER -->
+        <div class="footer">
+            
+            
+            <!-- FOOTER INNER -->
+            <div class="footer-inner">
+      
+                <p>© 2026 <a href="https://www.shauryumm.com/"> SHAUR YUMM</a></p></div></div>
+
+            
+            </div>
+            <!-- /FOOTER INNER -->
+            
+
+        </div>
+        <!-- /FOOTER -->
+
+
+        <!-- JAVASCRIPTS -->
+        <script type="text/javascript" src="assets/js/plugins.js"></script>
+        <script type="text/javascript" src="assets/js/main.js"></script>
+
+
+    </body> 
+    
+    
+</html>
